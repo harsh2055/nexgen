@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexGen Academy | Futuristic Coaching Institute</title>
+    <meta name="description" content="NexGen Academy - Transforming the future of education with cutting-edge tech courses and futuristic glassmorphism design.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://api.whatsapp.com/send?phone=1234567890&text=Hello! I'm interested in NexGen Academy courses." class="whatsapp-float" target="_blank" id="whatsapp-btn">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Navbar -->
+    <nav id="main-nav">
+        <div class="logo">NEXGEN</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#stats">Impact</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+        </ul>
+        <a href="#contact" class="btn-primary">Enroll Now</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <img src="assets/hero-bg.png" alt="Futuristic Background" class="hero-video-bg">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Evolve Your Skills <br>for the <span style="color: var(--primary)">Future</span></h1>
+            <p>Join the next generation of innovators. Master AI, Cyber Security, and Web Architecture with world-class mentors in a futuristic learning environment.</p>
+            <div class="hero-actions">
+                <a href="#courses" class="btn-primary">Explore Courses</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats" id="stats">
+        <div class="stat-card glass">
+            <h3 class="counter" data-target="5000">0</h3>
+            <p>Students Trained</p>
+        </div>
+        <div class="stat-card glass">
+            <h3 class="counter" data-target="150">0</h3>
+            <p>Expert Mentors</p>
+        </div>
+        <div class="stat-card glass">
+            <h3 class="counter" data-target="98">0</h3>
+            <p>Placement Rate %</p>
+        </div>
+        <div class="stat-card glass">
+            <h3 class="counter" data-target="25">0</h3>
+            <p>Global Awards</p>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="courses" id="courses">
+        <div class="section-header">
+            <h2>Our Core <span style="color: var(--primary)">Specializations</span></h2>
+            <p>Designed for the tech pioneers of tomorrow.</p>
+        </div>
+        <div class="course-grid">
+            <!-- AI Course -->
+            <div class="course-card glass">
+                <img src="assets/course-ai.png" alt="AI & ML" class="course-img">
+                <h4>AI & Deep Learning</h4>
+                <p>Master neural networks, computer vision, and NLP using the latest frameworks. Build sentient-like systems.</p>
+                <div class="course-footer">
+                    <span class="course-price">$899</span>
+                    <a href="#" class="btn-primary" style="padding: 0.5rem 1.2rem; font-size: 0.8rem;">Details</a>
+                </div>
+            </div>
+            <!-- Web Dev Course -->
+            <div class="course-card glass">
+                <img src="assets/course-web.png" alt="Web Development" class="course-img">
+                <h4>Full Stack Quantum</h4>
+                <p>Architecture modern, ultra-fast web applications with Next.js, Go, and decentralized databases.</p>
+                <div class="course-footer">
+                    <span class="course-price">$699</span>
+                    <a href="#" class="btn-primary" style="padding: 0.5rem 1.2rem; font-size: 0.8rem;">Details</a>
+                </div>
+            </div>
+            <!-- Cyber Course -->
+            <div class="course-card glass">
+                <img src="assets/course-cyber.png" alt="Cybersecurity" class="course-img">
+                <h4>Ethical Hacking X</h4>
+                <p>Protect the digital frontier. Learn advanced penetration testing and blockchain security protocols.</p>
+                <div class="course-footer">
+                    <span class="course-price">$799</span>
+                    <a href="#" class="btn-primary" style="padding: 0.5rem 1.2rem; font-size: 0.8rem;">Details</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-header">
+            <h2>What Our <span style="color: var(--secondary)">Alumni</span> Say</h2>
+            <p>From our labs to the world's leading tech giants.</p>
+        </div>
+        <div class="testimonial-grid">
+            <div class="testimonial-card glass">
+                <p>The immersive tech environment at NexGen is unmatched. The glassmorphism design isn't just on the site; the whole experience feels like living in the future.</p>
+                <div class="user-info">
+                    <div class="user-avatar"></div>
+                    <div class="user-details">
+                        <h5>Alex Rivera</h5>
+                        <span>Software Engineer @ CyberDyne</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card glass">
+                <p>I transitioned from a non-tech background to a Lead AI developer in just 6 months. The mentors here are truly from the next generation.</p>
+                <div class="user-info">
+                    <div class="user-avatar" style="background: linear-gradient(135deg, var(--secondary), #ff00ea);"></div>
+                    <div class="user-details">
+                        <h5>Sarah Chen</h5>
+                        <span>AI Researcher @ NeuralLink</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enrollment Modal -->
+    <div id="enroll-modal" class="modal-overlay">
+        <div class="modal-content glass">
+            <button class="close-modal">&times;</button>
+            <div class="section-header" style="margin-bottom: 2rem;">
+                <h2>Secure Your <span style="color: var(--primary)">Future</span></h2>
+                <p>Join the next cohort of NexGen pioneers.</p>
+            </div>
+            <form id="enroll-form" style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                    <label style="font-size: 0.9rem; color: var(--text-muted);">Full Name</label>
+                    <input type="text" required placeholder="John Doe" style="background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); padding: 1rem; border-radius: 10px; color: white; outline: none;">
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                    <label style="font-size: 0.9rem; color: var(--text-muted);">Email Address</label>
+                    <input type="email" required placeholder="john@future.com" style="background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); padding: 1rem; border-radius: 10px; color: white; outline: none;">
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                    <label style="font-size: 0.9rem; color: var(--text-muted);">Preferred Course</label>
+                    <select style="background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); padding: 1rem; border-radius: 10px; color: white; outline: none;">
+                        <option style="background: var(--bg-dark);">AI & Deep Learning</option>
+                        <option style="background: var(--bg-dark);">Full Stack Quantum</option>
+                        <option style="background: var(--bg-dark);">Ethical Hacking X</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%; margin-top: 1rem;">Submit Application</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer style="padding: 5rem 5% 2rem 5%; border-top: 1px solid var(--glass-border); margin-top: 5rem;">
+        <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 3rem;">
+            <div style="max-width: 300px;">
+                <div class="logo" style="margin-bottom: 1.5rem;">NEXGEN</div>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Building the architects of the digital tomorrow. NexGen Academy is where innovation meets education.</p>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 1.5rem;">Quick Links</h4>
+                <ul style="list-style: none; color: var(--text-muted); display: flex; flex-direction: column; gap: 0.8rem; font-size: 0.9rem;">
+                    <li><a href="#" style="color: inherit; text-decoration: none;">Privacy Policy</a></li>
+                    <li><a href="#" style="color: inherit; text-decoration: none;">Terms of Service</a></li>
+                    <li><a href="#" style="color: inherit; text-decoration: none;">Careers</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 1.5rem;">Connect</h4>
+                <div style="display: flex; gap: 1.5rem; font-size: 1.5rem;">
+                    <a href="#" style="color: var(--primary);"><i class="fab fa-twitter"></i></a>
+                    <a href="#" style="color: var(--primary);"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" style="color: var(--primary);"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 5rem; color: var(--text-muted); font-size: 0.8rem;">
+            &copy; 2026 NexGen Academy. All rights reserved. Designed with Glassmorphism.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
